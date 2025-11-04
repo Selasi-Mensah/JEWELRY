@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fdf6f0;
+  color: #333;
+}
+
+header {
+  background: #d4af37;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.gallery {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.product img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.chatbot {
+  padding: 20px;
+  background: #fff;
+  border-top: 2px solid #d4af37;
+}
+
+#chat-window {
+  height: 150px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
